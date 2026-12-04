@@ -1,0 +1,65 @@
+name: "Stormwake: text or translation problem"
+description: A word or sentence in Stormwake is wrong, unclear, cut off, or sounds unnatural in your language.
+title: "[Stormwake text] "
+labels: ["stormwake", "text"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping! Please don't write personal information here: issues are public.
+        You can write in your own language.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - 한국어 (Korean)
+        - 日本語 (Japanese)
+        - 简体中文 (Simplified Chinese)
+        - Español (Spanish)
+        - Português do Brasil (Portuguese, Brazil)
+        - Français (French)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is the problem?
+      options:
+        - The meaning is wrong
+        - It sounds unnatural
+        - The text is cut off or does not fit
+        - A word is not translated
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      description: "For example: the Settings screen, the bag, a tip at night, the Repair button."
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: The text as the game shows it
+      description: Copy it as exactly as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Your suggestion (optional)
+      description: How would a player in your language say it?
+  - type: input
+    id: version
+    attributes:
+      label: Game version (optional)
+      description: Shown at the bottom of the Settings screen.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: You can drag a picture into this box.
